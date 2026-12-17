@@ -11,7 +11,6 @@ For about eight years I've built what goes on air and the tools behind it: real-
 ### On air now
 
 - **AI for the news archive** - tools that help the newsroom search, tag and check footage at scale.
-- **Broadcast graphics on the web** - After Effects and Vizrt scenes rebuilt in the browser with GSAP, verified pixel by pixel against the originals.
 - **Visual QA for broadcast graphics** - deterministic render checks with Puppeteer, pixelmatch and a live Viz Engine.
 - **AI across the newsroom** - workshops and guides that have brought 30+ non-technical colleagues into everyday AI work.
 
@@ -25,7 +24,7 @@ For about eight years I've built what goes on air and the tools behind it: real-
 - A RAG helpdesk bot that answers Vizrt questions in Slack
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Tech stack: Vizrt real-time graphics, TypeScript and React, After Effects and GSAP, Claude Code and AI automation" width="100%">
+  <img src="./assets/stack.svg" alt="Tech stack: Vizrt real-time graphics, TypeScript and React, After Effects and Adobe tools, Claude Code and AI automation" width="100%">
 </p>
 
 <details>
